@@ -1,0 +1,26 @@
+{
+  "development": {
+    "username": "postgres",
+    "password": "kenny001",
+    "database": "IncidentManagement",
+    "host": "localhost",
+    "dialect": "postgres",
+    "operatorsAliases": false
+  },
+  "test": {
+    "username": "your_db_username",
+    "password": "your_db_password",
+    "database": "incident_management_test",
+    "host": "127.0.0.1",
+    "dialect": "postgres",
+    "operatorsAliases": false
+  },
+  "production": {
+    "username": "your_db_username",
+    "password": "your_db_password",
+    "database": "incident_management_prod",
+    "host": "127.0.0.1",
+    "dialect": "postgres",
+    "operatorsAliases": false
+  }
+}
